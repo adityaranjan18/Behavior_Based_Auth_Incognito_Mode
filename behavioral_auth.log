@@ -1,0 +1,217 @@
+2025-11-12 11:18:49,217 - app - INFO - Behavioral Authentication System initialized successfully
+2025-11-12 11:18:49,217 - app - INFO - Configuration: development
+2025-11-12 11:18:49,217 - app - INFO - Database: database/auth_system.db
+2025-11-12 11:18:49,217 - app - INFO - Models path: models/saved
+2025-11-12 11:18:49,246 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.137.82:5000
+2025-11-12 11:18:49,246 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-12 11:18:49,246 - werkzeug - INFO -  * Restarting with stat
+2025-11-12 11:18:56,413 - app - INFO - Behavioral Authentication System initialized successfully
+2025-11-12 11:18:56,413 - app - INFO - Configuration: development
+2025-11-12 11:18:56,413 - app - INFO - Database: database/auth_system.db
+2025-11-12 11:18:56,413 - app - INFO - Models path: models/saved
+2025-11-12 11:18:56,423 - werkzeug - WARNING -  * Debugger is active!
+2025-11-12 11:18:56,437 - werkzeug - INFO -  * Debugger PIN: 118-500-276
+2025-11-12 11:19:17,244 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:19:17] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-12 11:19:17,298 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:19:17] "GET /login HTTP/1.1" 200 -
+2025-11-12 11:19:17,440 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:19:17] "GET /static/css/styles.css HTTP/1.1" 200 -
+2025-11-12 11:19:17,476 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:19:17] "GET /static/js/login.js HTTP/1.1" 200 -
+2025-11-12 11:19:17,645 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:19:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-12 11:20:50,726 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:20:50] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2025-11-12 11:21:27,739 - app - INFO - New user registered: Priyanshu (ID: 1)
+2025-11-12 11:21:27,742 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:27] "POST /api/register HTTP/1.1" 200 -
+2025-11-12 11:21:33,560 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:33] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2025-11-12 11:21:36,880 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:36] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2025-11-12 11:21:51,739 - app - INFO - Initialized ML models for user 1
+2025-11-12 11:21:51,739 - utils.feature_extractor - INFO - BehavioralFeatureExtractor initialized with 38 features
+2025-11-12 11:21:51,739 - app - INFO - Initialized feature extractor for user 1
+2025-11-12 11:21:51,739 - app - INFO - Initialized drift detector for user 1
+2025-11-12 11:21:51,752 - app - INFO - User logged in: Priyanshu (Session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227)
+2025-11-12 11:21:51,754 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:51] "POST /api/login HTTP/1.1" 200 -
+2025-11-12 11:21:53,855 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:53] "GET /calibration HTTP/1.1" 200 -
+2025-11-12 11:21:53,893 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:53] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-11-12 11:21:53,948 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:53] "GET /static/js/calib.js HTTP/1.1" 200 -
+2025-11-12 11:21:53,970 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:53] "GET /socket.io/?EIO=4&transport=polling&t=Pfsdjnd HTTP/1.1" 200 -
+2025-11-12 11:21:53,989 - app - INFO - Client connected: ZAlYEcSy-N6aJ-nWAAAB
+2025-11-12 11:21:53,989 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:53] "POST /socket.io/?EIO=4&transport=polling&t=Pfsdjnw&sid=qdTyXMDeXf82PGa3AAAA HTTP/1.1" 200 -
+2025-11-12 11:21:53,994 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:53] "GET /socket.io/?EIO=4&transport=polling&t=Pfsdjo0&sid=qdTyXMDeXf82PGa3AAAA HTTP/1.1" 200 -
+2025-11-12 11:21:54,008 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:54] "GET /socket.io/?EIO=4&transport=polling&t=PfsdjoK&sid=qdTyXMDeXf82PGa3AAAA HTTP/1.1" 200 -
+2025-11-12 11:21:54,012 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:21:54] "POST /socket.io/?EIO=4&transport=polling&t=PfsdjoL&sid=qdTyXMDeXf82PGa3AAAA HTTP/1.1" 200 -
+2025-11-12 11:21:54,036 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:28:01,480 - app - INFO - Starting calibration completion process
+2025-11-12 11:28:01,496 - app - INFO - Processing calibration completion for session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:28:01,612 - app - INFO - Authenticated user 1 for calibration completion
+2025-11-12 11:28:01,616 - app - INFO - Retrieving behavioral data for user 1
+2025-11-12 11:28:01,712 - app - INFO - Retrieved 5 keystroke samples and 26 mouse samples
+2025-11-12 11:28:01,714 - app - INFO - Initializing ML components for user 1
+2025-11-12 11:28:01,714 - app - INFO - Extracting features from behavioral data
+2025-11-12 11:28:01,719 - app - INFO - Final feature count: 20 keystroke, 26 mouse
+2025-11-12 11:28:01,719 - app - INFO - Starting model training
+2025-11-12 11:28:01,719 - app - INFO - Training models with 46 total feature samples
+2025-11-12 11:28:01,719 - app - WARNING - Feature dimension mismatch: 18 != 38
+2025-11-12 11:28:42,380 - app - INFO - Model training completed: {'autoencoder': {'loss': 0.05420076847076416, 'threshold': 0.08420945633159227, 'mean_reconstruction_error': 0.046467251768216845}, 'svm': {'inlier_ratio': 0.782608695652174, 'support_vectors': 21}, 'isolation': {'inlier_ratio': 0.8913043478260869, 'n_estimators': 100}, 'pa': {'initialized': True}}
+2025-11-12 11:28:42,380 - app - INFO - Setting up drift detection baseline
+2025-11-12 11:28:42,585 - app - INFO - Drift detection baseline established
+2025-11-12 11:28:42,587 - app - INFO - Saving trained models
+2025-11-12 11:28:42,587 - absl - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-11-12 11:28:42,929 - app - INFO - Models saved successfully
+2025-11-12 11:28:42,929 - app - INFO - Updating user calibration status
+2025-11-12 11:28:42,957 - app - INFO - Database updated successfully
+2025-11-12 11:28:42,959 - app - INFO - Calibration completed successfully for user 1
+2025-11-12 11:28:42,962 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:28:42] "POST /api/calibration/complete HTTP/1.1" 200 -
+2025-11-12 11:29:06,561 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "GET /challenge HTTP/1.1" 200 -
+2025-11-12 11:29:06,599 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-11-12 11:29:06,605 - app - INFO - Client disconnected: ZAlYEcSy-N6aJ-nWAAAB
+2025-11-12 11:29:06,608 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "GET /socket.io/?EIO=4&transport=websocket&sid=qdTyXMDeXf82PGa3AAAA HTTP/1.1" 200 -
+2025-11-12 11:29:06,664 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "GET /static/js/challenge.js HTTP/1.1" 200 -
+2025-11-12 11:29:06,680 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "GET /socket.io/?EIO=4&transport=polling&t=PfsfNQt HTTP/1.1" 200 -
+2025-11-12 11:29:06,819 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "GET /socket.io/?EIO=4&transport=polling&t=PfsfNSz HTTP/1.1" 200 -
+2025-11-12 11:29:06,843 - app - INFO - Client connected: hYy14pBlGzYhiGiAAAAE
+2025-11-12 11:29:06,843 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "POST /socket.io/?EIO=4&transport=polling&t=PfsfNTS&sid=27rkBrdDYkm57858AAAC HTTP/1.1" 200 -
+2025-11-12 11:29:06,868 - app - INFO - Client connected: oMi_s9k4zaN9HHyNAAAF
+2025-11-12 11:29:06,870 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "POST /socket.io/?EIO=4&transport=polling&t=PfsfNTY&sid=IKqTHshyHMk0gf-tAAAD HTTP/1.1" 200 -
+2025-11-12 11:29:06,872 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "GET /socket.io/?EIO=4&transport=polling&t=PfsfNTX&sid=27rkBrdDYkm57858AAAC HTTP/1.1" 200 -
+2025-11-12 11:29:06,876 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "GET /socket.io/?EIO=4&transport=polling&t=PfsfNTZ&sid=IKqTHshyHMk0gf-tAAAD HTTP/1.1" 200 -
+2025-11-12 11:29:06,893 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "POST /socket.io/?EIO=4&transport=polling&t=PfsfNU4.0&sid=IKqTHshyHMk0gf-tAAAD HTTP/1.1" 200 -
+2025-11-12 11:29:06,900 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:29:06] "GET /socket.io/?EIO=4&transport=polling&t=PfsfNU4&sid=IKqTHshyHMk0gf-tAAAD HTTP/1.1" 200 -
+2025-11-12 11:29:06,919 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:29:06,934 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:29:52,089 - app - WARNING - Model update error: 'list' object has no attribute 'get'
+2025-11-12 11:30:28,110 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:28] "GET /socket.io/?EIO=4&transport=polling&t=PfsfhJD HTTP/1.1" 200 -
+2025-11-12 11:30:28,125 - app - INFO - Client connected: tN9RAKO9lXwcliO-AAAH
+2025-11-12 11:30:28,128 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:28] "POST /socket.io/?EIO=4&transport=polling&t=PfsfhJO&sid=rlpQw1Tag1Gl3pygAAAG HTTP/1.1" 200 -
+2025-11-12 11:30:28,134 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:28] "GET /socket.io/?EIO=4&transport=polling&t=PfsfhJP&sid=rlpQw1Tag1Gl3pygAAAG HTTP/1.1" 200 -
+2025-11-12 11:30:32,478 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:32] "GET /socket.io/?EIO=4&transport=polling&t=PfsfiNR HTTP/1.1" 200 -
+2025-11-12 11:30:32,489 - app - INFO - Client connected: gmoFoLAl8tqxdqlSAAAJ
+2025-11-12 11:30:32,491 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:32] "POST /socket.io/?EIO=4&transport=polling&t=PfsfiNa&sid=6tDT4T9XiXCOcB4eAAAI HTTP/1.1" 200 -
+2025-11-12 11:30:32,496 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:32] "GET /socket.io/?EIO=4&transport=polling&t=PfsfiNc&sid=6tDT4T9XiXCOcB4eAAAI HTTP/1.1" 200 -
+2025-11-12 11:30:32,527 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:30:33,413 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:33] "GET /socket.io/?EIO=4&transport=polling&t=Pfsfic7 HTTP/1.1" 200 -
+2025-11-12 11:30:33,432 - app - INFO - Client connected: LMNYbVmTY5qcJRjFAAAL
+2025-11-12 11:30:33,432 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:33] "POST /socket.io/?EIO=4&transport=polling&t=PfsficH&sid=CUAzKgvJKMyGDSbNAAAK HTTP/1.1" 200 -
+2025-11-12 11:30:33,439 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:33] "GET /socket.io/?EIO=4&transport=polling&t=PfsficI&sid=CUAzKgvJKMyGDSbNAAAK HTTP/1.1" 200 -
+2025-11-12 11:30:33,462 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:30:38,859 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:38] "GET /socket.io/?EIO=4&transport=polling&t=Pfsfjx3 HTTP/1.1" 200 -
+2025-11-12 11:30:38,865 - app - INFO - Client connected: ZwG1H_u8wM2I2fvSAAAN
+2025-11-12 11:30:38,865 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:38] "POST /socket.io/?EIO=4&transport=polling&t=PfsfjxF&sid=5ZWtBSkIBAc6-wRMAAAM HTTP/1.1" 200 -
+2025-11-12 11:30:38,873 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:38] "GET /socket.io/?EIO=4&transport=polling&t=PfsfjxG&sid=5ZWtBSkIBAc6-wRMAAAM HTTP/1.1" 200 -
+2025-11-12 11:30:38,899 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:30:39,873 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:39] "GET /socket.io/?EIO=4&transport=polling&t=PfsfkAz HTTP/1.1" 200 -
+2025-11-12 11:30:39,880 - app - INFO - Client connected: Qg4ucBCyrPumOXuUAAAP
+2025-11-12 11:30:39,887 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:39] "POST /socket.io/?EIO=4&transport=polling&t=PfsfkB9&sid=oABcYa5jZ04aQSUbAAAO HTTP/1.1" 200 -
+2025-11-12 11:30:39,892 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:39] "GET /socket.io/?EIO=4&transport=polling&t=PfsfkB9.0&sid=oABcYa5jZ04aQSUbAAAO HTTP/1.1" 200 -
+2025-11-12 11:30:39,919 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:30:50,519 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:50] "GET /socket.io/?EIO=4&transport=polling&t=PfsfmnM HTTP/1.1" 200 -
+2025-11-12 11:30:50,534 - app - INFO - Client connected: BxBb-e6l6c328WKpAAAR
+2025-11-12 11:30:50,536 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:50] "POST /socket.io/?EIO=4&transport=polling&t=PfsfmnX&sid=xKmv0TNr750GGsfHAAAQ HTTP/1.1" 200 -
+2025-11-12 11:30:50,543 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:50] "GET /socket.io/?EIO=4&transport=polling&t=PfsfmnY&sid=xKmv0TNr750GGsfHAAAQ HTTP/1.1" 200 -
+2025-11-12 11:30:50,568 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:30:51,350 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:51] "GET /socket.io/?EIO=4&transport=polling&t=Pfsfm-G HTTP/1.1" 200 -
+2025-11-12 11:30:51,358 - app - INFO - Client connected: vrLPRua8J5OvHImcAAAT
+2025-11-12 11:30:51,358 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:51] "POST /socket.io/?EIO=4&transport=polling&t=Pfsfm-T&sid=ONdaC1yi--izeXv5AAAS HTTP/1.1" 200 -
+2025-11-12 11:30:51,367 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:51] "GET /socket.io/?EIO=4&transport=polling&t=Pfsfm-T.0&sid=ONdaC1yi--izeXv5AAAS HTTP/1.1" 200 -
+2025-11-12 11:30:51,395 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:30:53,747 - app - WARNING - Model update error: 'list' object has no attribute 'get'
+2025-11-12 11:30:54,740 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:54] "GET /socket.io/?EIO=4&transport=polling&t=PfsfnpC HTTP/1.1" 200 -
+2025-11-12 11:30:54,748 - app - INFO - Client connected: DcHppa5J91nlTSlTAAAV
+2025-11-12 11:30:54,752 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:54] "POST /socket.io/?EIO=4&transport=polling&t=PfsfnpN&sid=I001q-O5aiVoDBH9AAAU HTTP/1.1" 200 -
+2025-11-12 11:30:54,757 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:54] "GET /socket.io/?EIO=4&transport=polling&t=PfsfnpO&sid=I001q-O5aiVoDBH9AAAU HTTP/1.1" 200 -
+2025-11-12 11:30:54,787 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:30:55,761 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:55] "GET /socket.io/?EIO=4&transport=polling&t=Pfsfo3F HTTP/1.1" 200 -
+2025-11-12 11:30:55,771 - app - INFO - Client connected: QJHNsZoZWO6hv3l3AAAX
+2025-11-12 11:30:55,771 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:55] "POST /socket.io/?EIO=4&transport=polling&t=Pfsfo3N&sid=cNJ8uZbPW3PVa1F1AAAW HTTP/1.1" 200 -
+2025-11-12 11:30:55,779 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:55] "GET /socket.io/?EIO=4&transport=polling&t=Pfsfo3P&sid=cNJ8uZbPW3PVa1F1AAAW HTTP/1.1" 200 -
+2025-11-12 11:30:55,805 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:30:56,564 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:56] "GET /socket.io/?EIO=4&transport=polling&t=PfsfoFl HTTP/1.1" 200 -
+2025-11-12 11:30:56,573 - app - INFO - Client connected: scziU5msLA3-p1ocAAAZ
+2025-11-12 11:30:56,575 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:56] "POST /socket.io/?EIO=4&transport=polling&t=PfsfoFw&sid=Rm5nFpPhDHLkfz7EAAAY HTTP/1.1" 200 -
+2025-11-12 11:30:56,580 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:56] "GET /socket.io/?EIO=4&transport=polling&t=PfsfoFy&sid=Rm5nFpPhDHLkfz7EAAAY HTTP/1.1" 200 -
+2025-11-12 11:30:56,608 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:30:57,674 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:57] "GET /socket.io/?EIO=4&transport=polling&t=PfsfoX8 HTTP/1.1" 200 -
+2025-11-12 11:30:57,687 - app - INFO - Client connected: XlM3kT-_unCvLm1kAAAb
+2025-11-12 11:30:57,687 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:57] "POST /socket.io/?EIO=4&transport=polling&t=PfsfoXI&sid=q2dgli52Xwynr-MaAAAa HTTP/1.1" 200 -
+2025-11-12 11:30:57,694 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:30:57] "GET /socket.io/?EIO=4&transport=polling&t=PfsfoXK&sid=q2dgli52Xwynr-MaAAAa HTTP/1.1" 200 -
+2025-11-12 11:30:57,724 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:31:30,464 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:30] "GET /socket.io/?EIO=4&transport=polling&t=PfsfwXQ HTTP/1.1" 200 -
+2025-11-12 11:31:30,472 - app - INFO - Client connected: Pxy_7gATyjC6wKp7AAAd
+2025-11-12 11:31:30,477 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:30] "POST /socket.io/?EIO=4&transport=polling&t=PfsfwXa&sid=CLozKLgELzAGczJdAAAc HTTP/1.1" 200 -
+2025-11-12 11:31:30,481 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:30] "GET /socket.io/?EIO=4&transport=polling&t=PfsfwXb&sid=CLozKLgELzAGczJdAAAc HTTP/1.1" 200 -
+2025-11-12 11:31:30,524 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:31:31,173 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:31] "GET /socket.io/?EIO=4&transport=polling&t=PfsfwiQ HTTP/1.1" 200 -
+2025-11-12 11:31:31,192 - app - INFO - Client connected: HG-AYoBy5T-IgYhLAAAf
+2025-11-12 11:31:31,203 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:31] "POST /socket.io/?EIO=4&transport=polling&t=Pfsfwil&sid=amVxB4mQ5LqYF56bAAAe HTTP/1.1" 200 -
+2025-11-12 11:31:31,203 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:31] "GET /socket.io/?EIO=4&transport=polling&t=Pfsfwim&sid=amVxB4mQ5LqYF56bAAAe HTTP/1.1" 200 -
+2025-11-12 11:31:31,243 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:31:32,540 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:32] "GET /socket.io/?EIO=4&transport=polling&t=Pfsfx1r HTTP/1.1" 200 -
+2025-11-12 11:31:32,549 - app - INFO - Client connected: dsnUzb66mRkYf8IkAAAh
+2025-11-12 11:31:32,553 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:32] "POST /socket.io/?EIO=4&transport=polling&t=Pfsfx22&sid=4yqLKGyoI8U-dyUUAAAg HTTP/1.1" 200 -
+2025-11-12 11:31:32,562 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:32] "GET /socket.io/?EIO=4&transport=polling&t=Pfsfx23&sid=4yqLKGyoI8U-dyUUAAAg HTTP/1.1" 200 -
+2025-11-12 11:31:32,590 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:31:33,242 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:33] "GET /socket.io/?EIO=4&transport=polling&t=PfsfxCp HTTP/1.1" 200 -
+2025-11-12 11:31:33,249 - app - INFO - Client connected: Pvf9NGTq8OrFc3gTAAAj
+2025-11-12 11:31:33,253 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:33] "POST /socket.io/?EIO=4&transport=polling&t=PfsfxD0&sid=IJ5sgIQ8j1u30s_kAAAi HTTP/1.1" 200 -
+2025-11-12 11:31:33,258 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:33] "GET /socket.io/?EIO=4&transport=polling&t=PfsfxD1&sid=IJ5sgIQ8j1u30s_kAAAi HTTP/1.1" 200 -
+2025-11-12 11:31:33,286 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:31:35,760 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:35] "GET /socket.io/?EIO=4&transport=polling&t=PfsfxqH HTTP/1.1" 200 -
+2025-11-12 11:31:35,776 - app - INFO - Client connected: bXhCItWtRybvI3zqAAAl
+2025-11-12 11:31:35,776 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:35] "POST /socket.io/?EIO=4&transport=polling&t=PfsfxqR&sid=EmsE2L61YHxFgyAXAAAk HTTP/1.1" 200 -
+2025-11-12 11:31:35,778 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:35] "GET /socket.io/?EIO=4&transport=polling&t=PfsfxqS&sid=EmsE2L61YHxFgyAXAAAk HTTP/1.1" 200 -
+2025-11-12 11:31:35,806 - app - INFO - Socket joined session: a654f61182506173ecebf34fad67491753d5d6e35a021733c3bc7d87a0926227
+2025-11-12 11:31:36,268 - app - INFO - User logged out: Priyanshu
+2025-11-12 11:31:36,268 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "POST /api/logout HTTP/1.1" 200 -
+2025-11-12 11:31:36,288 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /login HTTP/1.1" 200 -
+2025-11-12 11:31:36,328 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-11-12 11:31:36,337 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "[36mGET /static/js/login.js HTTP/1.1[0m" 304 -
+2025-11-12 11:31:36,359 - app - INFO - Client disconnected: hYy14pBlGzYhiGiAAAAE
+2025-11-12 11:31:36,362 - app - INFO - Client disconnected: Qg4ucBCyrPumOXuUAAAP
+2025-11-12 11:31:36,362 - app - INFO - Client disconnected: QJHNsZoZWO6hv3l3AAAX
+2025-11-12 11:31:36,362 - app - INFO - Client disconnected: vrLPRua8J5OvHImcAAAT
+2025-11-12 11:31:36,365 - app - INFO - Client disconnected: gmoFoLAl8tqxdqlSAAAJ
+2025-11-12 11:31:36,367 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=27rkBrdDYkm57858AAAC HTTP/1.1" 200 -
+2025-11-12 11:31:36,369 - app - INFO - Client disconnected: HG-AYoBy5T-IgYhLAAAf
+2025-11-12 11:31:36,372 - app - INFO - Client disconnected: oMi_s9k4zaN9HHyNAAAF
+2025-11-12 11:31:36,373 - app - INFO - Client disconnected: tN9RAKO9lXwcliO-AAAH
+2025-11-12 11:31:36,374 - app - INFO - Client disconnected: LMNYbVmTY5qcJRjFAAAL
+2025-11-12 11:31:36,374 - app - INFO - Client disconnected: XlM3kT-_unCvLm1kAAAb
+2025-11-12 11:31:36,376 - app - INFO - Client disconnected: Pvf9NGTq8OrFc3gTAAAj
+2025-11-12 11:31:36,376 - app - INFO - Client disconnected: DcHppa5J91nlTSlTAAAV
+2025-11-12 11:31:36,376 - app - INFO - Client disconnected: BxBb-e6l6c328WKpAAAR
+2025-11-12 11:31:36,378 - app - INFO - Client disconnected: scziU5msLA3-p1ocAAAZ
+2025-11-12 11:31:36,378 - app - INFO - Client disconnected: ZwG1H_u8wM2I2fvSAAAN
+2025-11-12 11:31:36,378 - app - INFO - Client disconnected: Pxy_7gATyjC6wKp7AAAd
+2025-11-12 11:31:36,378 - app - INFO - Client disconnected: bXhCItWtRybvI3zqAAAl
+2025-11-12 11:31:36,380 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=oABcYa5jZ04aQSUbAAAO HTTP/1.1" 200 -
+2025-11-12 11:31:36,380 - app - INFO - Client disconnected: dsnUzb66mRkYf8IkAAAh
+2025-11-12 11:31:36,381 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=cNJ8uZbPW3PVa1F1AAAW HTTP/1.1" 200 -
+2025-11-12 11:31:36,381 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=ONdaC1yi--izeXv5AAAS HTTP/1.1" 200 -
+2025-11-12 11:31:36,381 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=6tDT4T9XiXCOcB4eAAAI HTTP/1.1" 200 -
+2025-11-12 11:31:36,384 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=amVxB4mQ5LqYF56bAAAe HTTP/1.1" 200 -
+2025-11-12 11:31:36,386 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=IKqTHshyHMk0gf-tAAAD HTTP/1.1" 200 -
+2025-11-12 11:31:36,386 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=rlpQw1Tag1Gl3pygAAAG HTTP/1.1" 200 -
+2025-11-12 11:31:36,389 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=CUAzKgvJKMyGDSbNAAAK HTTP/1.1" 200 -
+2025-11-12 11:31:36,389 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=q2dgli52Xwynr-MaAAAa HTTP/1.1" 200 -
+2025-11-12 11:31:36,389 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=IJ5sgIQ8j1u30s_kAAAi HTTP/1.1" 200 -
+2025-11-12 11:31:36,391 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=I001q-O5aiVoDBH9AAAU HTTP/1.1" 200 -
+2025-11-12 11:31:36,391 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=xKmv0TNr750GGsfHAAAQ HTTP/1.1" 200 -
+2025-11-12 11:31:36,391 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=Rm5nFpPhDHLkfz7EAAAY HTTP/1.1" 200 -
+2025-11-12 11:31:36,391 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=5ZWtBSkIBAc6-wRMAAAM HTTP/1.1" 200 -
+2025-11-12 11:31:36,391 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=CLozKLgELzAGczJdAAAc HTTP/1.1" 200 -
+2025-11-12 11:31:36,391 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=EmsE2L61YHxFgyAXAAAk HTTP/1.1" 200 -
+2025-11-12 11:31:36,391 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 11:31:36] "GET /socket.io/?EIO=4&transport=websocket&sid=4yqLKGyoI8U-dyUUAAAg HTTP/1.1" 200 -
+2025-11-12 11:52:53,754 - werkzeug - INFO - 192.168.137.82 - - [12/Nov/2025 11:52:53] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-12 11:52:53,761 - werkzeug - INFO - 192.168.137.82 - - [12/Nov/2025 11:52:53] "GET /login HTTP/1.1" 200 -
+2025-11-12 11:52:53,801 - werkzeug - INFO - 192.168.137.82 - - [12/Nov/2025 11:52:53] "GET /static/css/styles.css HTTP/1.1" 200 -
+2025-11-12 11:52:53,812 - werkzeug - INFO - 192.168.137.82 - - [12/Nov/2025 11:52:53] "GET /static/js/login.js HTTP/1.1" 200 -
+2025-11-12 11:52:54,250 - werkzeug - INFO - 192.168.137.82 - - [12/Nov/2025 11:52:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-12 12:21:40,811 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 12:21:40] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-12 12:21:40,814 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 12:21:40] "GET /login HTTP/1.1" 200 -
+2025-11-12 12:21:40,849 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 12:21:40] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-11-12 12:21:40,857 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 12:21:40] "[36mGET /static/js/login.js HTTP/1.1[0m" 304 -
+2025-11-12 12:33:46,071 - app - ERROR - Session cleanup error: database is locked
+2025-11-12 12:33:53,256 - app - ERROR - Session cleanup error: database is locked
+2025-11-12 12:53:27,199 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 12:53:27] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-12 12:53:27,210 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 12:53:27] "GET /login HTTP/1.1" 200 -
+2025-11-12 12:53:27,264 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 12:53:27] "[36mGET /static/js/login.js HTTP/1.1[0m" 304 -
+2025-11-12 12:53:27,278 - werkzeug - INFO - 127.0.0.1 - - [12/Nov/2025 12:53:27] "GET /static/css/styles.css HTTP/1.1" 200 -

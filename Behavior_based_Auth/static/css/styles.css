@@ -2801,3 +2801,40 @@ body::before {
         border-bottom: 1px dashed #eee !important; /* Lighter borders for lists */
     }
 }
+/* === Incognito_Mode Branding === */
+
+.incognito-header {
+    text-align: center;
+    padding: var(--spacing-xl) var(--spacing-md);
+    background: var(--primary-gradient);
+    box-shadow: var(--shadow-lg);
+    border-bottom: 1px solid var(--border-color);
+    animation: fadeIn 1s ease-out;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+}
+
+.header-logo img {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    animation: glow 2s infinite alternate;
+}
+
+.incognito-header h1 {
+    font-size: var(--font-size-3xl);
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+.header-subtitle {
+    color: #e0e7ff;
+    font-size: var(--font-size-base);
+    margin-top: var(--spacing-sm);
+}

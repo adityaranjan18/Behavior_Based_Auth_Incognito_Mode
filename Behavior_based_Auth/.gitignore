@@ -1,0 +1,58 @@
+# ==============================
+# Python & Flask Project Ignore
+# ==============================
+
+# Virtual environment (never upload!)
+venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model weights or saved ML models
+models/saved/
+*.h5
+*.pkl
+*.joblib
+*.onnx
+
+# Database files
+*.db
+*.sqlite3
+
+# Environment & config files
+.env
+*.env
+config.ini
+
+# Logs & cache
+*.log
+*.tmp
+.cache/
+*.bak
+
+# System or IDE-specific files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# OS-specific files
+ehthumbs.db
+desktop.ini
+
+# Large TensorFlow / PyTorch binaries (just in case)
+*_tensorflow_*
+*_torch_*
+
+# ==============================
+# End of .gitignore
+# ==============================
